@@ -6,7 +6,8 @@
 <br>
 
 
-[[https://github.com/bioinfokushwaha/RGCap/blob/master/RGCap.png]]
+[[https://github.com/bioinfokushwaha/RGCap/blob/master/RGcap.png]]
+
 
 
 
