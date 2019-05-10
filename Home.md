@@ -5,8 +5,8 @@
 <br>
 <br>
 
-[[https://github.com/bioinfokushwaha/ RGCap/Data-processing-workflow-for-the-NBSPred-pipeline.png]]
 
+[[https://github.com/bioinfokushwaha/RGCap/blob/master/RGCap.png]]
 
 
 
